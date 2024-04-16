@@ -40,9 +40,9 @@ template.
 ### Expected Outcomes
 
 - Improved documentation with updated information
-- tutorials about how to use artbox
-- create video/audio materials for other projects and list it in a gallery
-  section in the documentation
+- Improved the documentation configuration (mkdocs)
+- a series of 6 tutorials about how to use artbox with real examples
+- publish it in other tech blog medias
 
 ### Details
 
@@ -50,4 +50,4 @@ template.
     - Python
     - Object-oriented programming (OOP)
     - YAML
-- Expected Time: 350 hours Potential Mentor(s): Ivan Ogasawara, Sandro Loch
+- Expected Time: 350 hours Potential Mentor(s): Ivan Ogasawara
