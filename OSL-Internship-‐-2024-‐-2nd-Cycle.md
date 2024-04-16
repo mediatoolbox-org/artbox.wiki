@@ -1,8 +1,6 @@
 # ArtBox
 
-## Project Idea 1: Improve ArtBox documentation and create tutorials
-
-### Abstract
+## Abstract
 
 ArtBox is a tool set for handling multimedia files with a bunch of useful
 functions.
@@ -26,6 +24,10 @@ BSD 3 Clause: https://github.com/osl-incubator/artbox/blob/main/LICENSE
 
 https://github.com/osl-incubator/artbox/blob/main/CODE_OF_CONDUCT.md
 
+---
+
+## Project Idea 1: Improve ArtBox documentation and create tutorials
+
 ### Current State
 
 The current documentation structure is just an initial version from scicookie
@@ -43,6 +45,32 @@ template.
 - Improved the documentation configuration (mkdocs)
 - a series of 6 tutorials about how to use artbox with real examples
 - publish it in other tech blog medias
+
+### Details
+
+- Prerequisites:
+    - Python
+    - Object-oriented programming (OOP)
+    - YAML
+- Expected Time: 350 hours Potential Mentor(s): Ivan Ogasawara
+
+
+---
+
+## Project Idea 2: Split ArtBox in API and CLI
+
+### Current State
+
+Currently, ArtBox just offer a CLI. We need to break it down into API and CLI, so people could use artbox as a library as well with the same functionalities.
+
+### Tasks
+
+- break down ArtBox in API and CLI
+- refactor the current classes to be use as an API
+
+### Expected Outcomes
+
+- ArtBox should be able to be executed as CLI or API
 
 ### Details
 
