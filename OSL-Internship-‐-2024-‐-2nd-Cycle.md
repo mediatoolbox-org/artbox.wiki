@@ -1,5 +1,11 @@
 # ArtBox
 
+- **Documentation**: https://osl-incubator.github.io/artbox
+- **License**: BSD 3 Clause: https://github.com/osl-incubator/artbox/blob/main/LICENSE
+- **Code of Conduct**: https://github.com/osl-incubator/artbox/blob/main/CODE_OF_CONDUCT.md
+
+---
+
 ## Abstract
 
 ArtBox is a tool set for handling multimedia files with a bunch of useful
@@ -15,14 +21,6 @@ Key Features:
 - Combine audio and video files
 
 This proposal aims to improve the documentation and the tutorials
-
-### License
-
-BSD 3 Clause: https://github.com/osl-incubator/artbox/blob/main/LICENSE
-
-### Code of Conduct
-
-https://github.com/osl-incubator/artbox/blob/main/CODE_OF_CONDUCT.md
 
 ---
 
